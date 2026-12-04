@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | Vindi Pay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Vindi Pay" class="logo-image">
+            <div class="logo">vindi<span>pay</span></div>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="features.html" class="active">Features</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="about.html">About us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <a href="/login" class="btn btn-secondary">Log in</a>
+            <a href="/signup" class="btn btn-primary">Get started →</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <header class="page-intro">
+        <div class="kicker">Capabilities</div>
+        <h1>Every detail built around <span class="gradient-text">speed and control.</span></h1>
+        <p>Instead of listing buzzwords, test how Vindi Pay's core tools actually behave in your hands.</p>
+    </header>
+
+    <main class="wrap">
+        <!-- SHOWCASE 1: INTERACTIVE VIRTUAL CARD FREEZE -->
+        <section class="showcase-row">
+            <div class="showcase-copy">
+                <div class="kicker">01 · Card Security</div>
+                <h2>Virtual cards you control in real time.</h2>
+                <p>
+                    Never hand out your primary bank credentials on unfamiliar websites. Create a dedicated Vindi Digital Card for online checkouts, and freeze or unfreeze it immediately whenever you choose.
+                </p>
+                <ul class="check-list">
+                    <li>Instant card freeze & unfreeze with zero phone calls</li>
+                    <li>Separate cards for subscriptions and one-time checkouts</li>
+                    <li>Real-time spend notifications the moment a charge hits</li>
+                </ul>
+            </div>
+
+            <div class="ui-stage">
+                <div class="mini-card-preview" id="demoCardPreview">
+                    <small style="color:var(--gold); font-weight:700; letter-spacing:1.5px;">VINDI VIRTUAL CARD</small>
+                    <h3 class="mono" style="margin:16px 0; font-size:18px; letter-spacing:2px;">4921 •••• •••• 2048</h3>
+                    <div style="display:flex; justify-content:space-between; font-size:12px;">
+                        <span>CARDHOLDER</span>
+                        <span class="mono">EXP 09/29</span>
+                    </div>
+                </div>
+                <div class="freeze-bar">
+                    <div>
+                        <strong style="display:block; font-size:13.5px;" id="cardStatusTitle">Card is Active</strong>
+                        <small style="color:var(--text-secondary); font-size:12px;" id="cardStatusSub">Ready for online payments</small>
+                    </div>
+                    <button type="button" class="switch-btn" id="freezeToggleBtn">Freeze Card</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SHOWCASE 2: CLEAN LEDGER RECEIPTS -->
+        <section class="showcase-row">
+            <div class="ui-stage">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+                    <span class="mono" style="font-size:12px; color:var(--gold);">RECEIPT #VP-8842</span>
+                    <span class="ledger-tag">SETTLED</span>
+                </div>
+                <div class="receipt-line">
+                    <span>Recipient</span>
+                    <strong>Amina Hassan (@amina)</strong>
+                </div>
+                <div class="receipt-line">
+                    <span>Note</span>
+                    <strong style="font-family:inherit;">Project milestone & supplies</strong>
+                </div>
+                <div class="receipt-line">
+                    <span>Settlement time</span>
+                    <strong>0.18 seconds</strong>
+                </div>
+                <div class="receipt-total">
+                    <span>Total Sent</span>
+                    <h3>$145.00</h3>
+                </div>
+            </div>
+
+            <div class="showcase-copy">
+                <div class="kicker">02 · Clear Records</div>
+                <h2>Receipts that actually make sense.</h2>
+                <p>
+                    No cryptic merchant codes or unlabelled deductions. Every transfer carries clear names, personal notes, timestamps, and exact fee breakdowns so tracking your money takes seconds.
+                </p>
+                <ul class="check-list">
+                    <li>Attach personal notes to every transfer</li>
+                    <li>Instant verifiable confirmation receipts</li>
+                    <li>Effortless separation between personal and hustle income</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <section class="closing-strip">
+        <div class="kicker">Built with Vast Enterprise</div>
+        <h2>Ready to put these tools to work?</h2>
+        <p>Create your account in less than two minutes.</p>
+        <a href="/signup" class="btn btn-primary">Get started →</a>
+    </section>
+
+    <footer>
+        <a href="index.html" class="logo">vindi<span>pay</span></a>
+        <span>© 2026 Vindi Pay · In collaboration with Vast Enterprise. All rights reserved.</span>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="about.html">About us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
